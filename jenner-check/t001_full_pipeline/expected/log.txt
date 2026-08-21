@@ -1,0 +1,103 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote data (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA data_selected
+
+
+NOTE: Read 20 rows from data.
+NOTE: Wrote data_selected (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA data_cleaned
+
+
+NOTE: Read 20 rows from data_selected.
+NOTE: Wrote data_cleaned (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA streaming_service
+
+
+NOTE: Read 20 rows from data_cleaned.
+NOTE: Wrote streaming_service (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SURVEYSELECT data=streaming_service
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC TABULATE
+NOTE: PROC SGPLOT data=streaming_service
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=streaming_service
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SGPLOT data=streaming_service
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: PROC SGPLOT data=streaming_service
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+NOTE: PROC SGPLOT data=streaming_service
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot4.svg
+NOTE: DATA filtered_data1
+
+
+NOTE: Read 6 rows from streaming_service.
+NOTE: Wrote filtered_data1 (6 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=filtered_data1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot5.svg
+NOTE: PROC SGPLOT data=filtered_data1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot6.svg
+NOTE: DATA filtered_data2
+
+
+NOTE: Read 2 rows from streaming_service.
+NOTE: Wrote filtered_data2 (2 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=filtered_data2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot7.svg
+NOTE: PROC SGPLOT data=filtered_data2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot8.svg
+NOTE: DATA filtered_data3
+
+
+NOTE: Read 2 rows from streaming_service.
+NOTE: Wrote filtered_data3 (2 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=filtered_data3
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot9.svg
+NOTE: PROC SGPLOT data=filtered_data3
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot10.svg

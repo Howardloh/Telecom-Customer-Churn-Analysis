@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_datacleaned_export",
+  "source_file": "SAS Code/DataCleaned.sas",
+  "source_blob_sha": "6e0552bdc0b0296c5abf8d5eeb85173d82b71dcb",
+  "source_commit": "9ab3528a4615f9ac1a4ee04227e035db7366fe4c",
+  "notes": "Data selection, cleaning, PROC EXPORT and PROC PRINT from DataCleaned.sas (lines 8-24), verbatim except the PROC EXPORT outfile= path rewritten from the author's hardcoded /home/u63486410/Assignment/... path to a relative ./cleaned_telecom_customer_churn.csv. autoexec.sas supplies the same 20-row inline DATALINES mock of the data_selected columns used by t001, matching PROC IMPORT's sanitized names from the repo's own updated_telecom_customer_churn.csv header."
+}

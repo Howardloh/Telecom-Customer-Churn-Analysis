@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote data (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA data_selected
+
+
+NOTE: Read 20 rows from data.
+NOTE: Wrote data_selected (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA data_cleaned
+
+
+NOTE: Read 20 rows from data_selected.
+NOTE: Wrote data_cleaned (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC EXPORT data=data_cleaned outfile=./cleaned_telecom_customer_churn.csv
+
+NOTE: Exported 20 rows to ./cleaned_telecom_customer_churn.csv.
+NOTE: PROC PRINT data=data_cleaned
+
+NOTE: PROC PRINT completed: 20 observations printed, 8 variables
