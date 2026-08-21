@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_oneway",
+  "source_file": "SAS Code/FREQ.sas",
+  "source_blob_sha": "9607a6e35ea5beda951415c426f472d25a1c07c1",
+  "source_commit": "9ab3528a4615f9ac1a4ee04227e035db7366fe4c",
+  "notes": "One-way PROC FREQ pass from FREQ.sas (lines 8-31), verbatim from the streaming_service categorization step onward: five separate PROC FREQ TABLES calls (Phone_Service, Internet_Type, Total_Streaming_Usage, Contract, Customer_Status), each a plain one-way frequency table with no CHISQ crosstab. autoexec.sas supplies a 20-row inline DATALINES mock of cleaned_telecom_customer_churn.csv's columns (the file DataCleaned.sas exports and this script imports), same SAS-sanitized names, real category values preserved."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_full_pipeline",
+  "source_file": "FullCode.sas",
+  "source_blob_sha": "9a500ce4c6a5affb345a4e3eee6a9ebffe9faa72",
+  "source_commit": "9ab3528a4615f9ac1a4ee04227e035db7366fe4c",
+  "notes": "Full end-to-end pipeline from FullCode.sas (lines 9-150), verbatim from the DATA data_selected step onward: keep/clean, streaming-usage categorization, four chi-square PROC FREQ crosstabs, PROC SURVEYSELECT, PROC TABULATE, and 11 PROC SGPLOT bar charts across the full and filtered subsets. autoexec.sas supplies a 20-row inline DATALINES mock of the 8 columns the script actually keeps (same SAS-sanitized names PROC IMPORT GETNAMES=YES produces from the repo's own updated_telecom_customer_churn.csv header), with real category values (\"Fiber Optic\", \"Month-to-Month\") preserved so the script's own WHERE filters still match. PROC SURVEYSELECT N scaled from 2000 to 10 to fit the 20-row mock population."
+}

@@ -1,0 +1,23 @@
+
+  Obs  Phone_Service  Internet_Service  Internet_Type  Streaming_TV  Streaming_Movies  Streaming_Music        Contract  Customer_Status
+    1  Yes            Yes               Cable          Yes           No                No               One Year        Stayed
+    2  Yes            Yes               Cable          No            Yes               Yes              Month-to-Month  Stayed
+    3  No             Yes               Fiber Optic    Yes           No                No               Month-to-Month  Churned
+    4  Yes            Yes               Fiber Optic    Yes           Yes               Yes              Month-to-Month  Churned
+    5  Yes            Yes               Cable          No            Yes               No               Two Year        Stayed
+    6  No             No                None           No            No                No               Month-to-Month  Joined
+    7  Yes            Yes               Fiber Optic    Yes           Yes               Yes              Two Year        Stayed
+    8  Yes            Yes               DSL            No            No                No               Month-to-Month  Churned
+    9  Yes            Yes               DSL            Yes           No                Yes              One Year        Stayed
+   10  No             Yes               Fiber Optic    No            Yes               No               Month-to-Month  Churned
+   11  Yes            Yes               Fiber Optic    Yes           Yes               No               Two Year        Stayed
+   12  Yes            No                None           No            No                No               Month-to-Month  Joined
+   13  Yes            Yes               Cable          No            No                No               One Year        Stayed
+   14  Yes            Yes               Fiber Optic    Yes           Yes               No               Month-to-Month  Churned
+   15  Yes            Yes               Fiber Optic    Yes           Yes               Yes              Two Year        Stayed
+   16  No             Yes               DSL            No            No                No               Month-to-Month  Churned
+   17  Yes            Yes               Cable          Yes           No                Yes              One Year        Stayed
+   18  Yes            No                None           No            No                No               Month-to-Month  Stayed
+   19  No             Yes               Fiber Optic    Yes           Yes               No               Month-to-Month  Churned
+   20  Yes            Yes               Fiber Optic    Yes           Yes               Yes              Two Year        Stayed
+
